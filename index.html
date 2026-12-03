@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Little Keepsake — Make memories beautiful</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&family=Caveat:wght@500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="app-shell">
+  <aside class="sidebar" id="sidebar">
+    <a class="brand" href="#" data-page="home"><span class="brand-mark">✿</span><span>little <b>keepsake</b><small>MAKE MEMORIES BEAUTIFUL</small></span></a>
+    <div class="workspace-label">WORKSPACE</div>
+    <button class="nav active" data-page="home"><i>⌂</i> Home</button>
+    <button class="nav" data-page="studio"><i>✧</i> AI Design Studio <span class="new">NEW</span></button>
+    <button class="nav" data-page="explore"><i>▦</i> Explore designs</button>
+    <button class="nav" data-page="playground"><i>✳</i> Playground</button>
+    <div class="workspace-label spaced">YOUR LIBRARY</div>
+    <button class="nav" data-page="projects"><i>▤</i> My projects</button>
+    <button class="nav" data-page="saved"><i>♡</i> Favourites</button>
+    <button class="nav" data-page="exports"><i>⇩</i> Export centre</button>
+    <div class="sidebar-bottom"><div class="tip-card"><span>✦ A little reminder</span><p>Your memories don't need to be perfect. They just need to be yours.</p></div><button class="nav" data-page="settings"><i>⚙</i> Settings</button><div class="profile"><div class="avatar">L</div><span><b>My creative space</b><small>Personal workspace</small></span><span class="dots">•••</span></div></div>
+  </aside>
+  <main class="main">
+    <header class="topbar"><button class="mobile-menu" id="menuBtn">☰</button><div class="crumb" id="crumb">Home <span>/</span> Overview</div><div class="top-actions"><button class="icon-btn" title="Notifications">♧</button><button class="help-btn" data-page="help">? Help</button><button class="primary small" data-page="studio">＋ Create new</button></div></header>
+    <section class="page active" id="page-home">
+      <div class="welcome"><div><div class="eyebrow">YOUR LITTLE CORNER OF CREATIVITY</div><h1>Every memory has<br><em>a story to tell.</em></h1><p>Turn your favourite moments into something worth keeping.</p><button class="primary" data-page="studio">✧ Start creating <span>→</span></button></div><div class="hero-art"><div class="hero-paper paper-one"><span>the little things</span><div class="hero-photo photo-a"></div><div class="hero-photo photo-b"></div><b>♡</b></div><div class="hero-paper paper-two"><span>MEMORIES</span><div class="hero-photo photo-c"></div><small>collected with love</small></div><div class="spark s1">✳</div><div class="spark s2">✧</div></div></div>
+      <div class="section-head"><div><div class="eyebrow">A GOOD PLACE TO BEGIN</div><h2>What are we making today?</h2></div><button class="text-link" data-page="explore">Explore all ideas →</button></div>
+      <div class="quick-grid">
+        <button class="quick-card peach" data-page="studio"><span>✧</span><b>AI scrapbook</b><small>Let the ideas surprise you</small><i>→</i></button>
+        <button class="quick-card lilac" data-page="playground"><span>▧</span><b>Photo collage</b><small>Mix, layer and play</small><i>→</i></button>
+        <button class="quick-card sage" data-page="explore"><span>▤</span><b>Memory journal</b><small>A page for every story</small><i>→</i></button>
+        <button class="quick-card butter" data-page="explore"><span>✿</span><b>Creative poster</b><small>Make a moment stand out</small><i>→</i></button>
+      </div>
+      <div class="section-head"><div><div class="eyebrow">FRESH INSPIRATION</div><h2>Find your next feeling</h2></div><button class="text-link" data-page="explore">View collection →</button></div>
+      <div class="collection-grid">
+        <div class="collection c-vintage" data-style="Vintage diary"><span>01 / SOFT & NOSTALGIC</span><b>Vintage<br>diary</b><small>Paper scraps · film grain · handwritten notes</small></div>
+        <div class="collection c-editorial" data-style="Editorial"><span>02 / BOLD & MODERN</span><b>Sunday<br>editorial</b><small>Big type · unexpected crops · clean space</small></div>
+        <div class="collection c-dreamy" data-style="Dreamy pastel"><span>03 / LIGHT & DREAMY</span><b>Dreamy<br>days</b><small>Soft tones · layered frames · tiny details</small></div>
+      </div>
+      <div class="section-head"><div><div class="eyebrow">PICK UP WHERE YOU LEFT OFF</div><h2>Recent projects</h2></div><button class="text-link" data-page="projects">See all →</button></div>
+      <div id="recentProjects" class="empty-state compact"><span>♡</span><b>Your next favourite project starts here.</b><small>Created designs will appear here.</small></div>
+    </section>
+    <section class="page" id="page-studio">
+      <div class="page-intro"><div class="eyebrow">THE CREATIVE ENGINE</div><h1>AI Design <em>Studio</em></h1><p>One set of photos. Endless ways to tell the story.</p></div>
+      <div class="studio-layout">
+        <div class="studio-controls">
+          <div class="panel"><div class="panel-title"><span>01</span><div><b>Your photographs</b><small>Upload up to 20 images</small></div></div>
+            <label class="upload-zone" for="photoInput"><span class="upload-icon">＋</span><b>Drop your memories here</b><small>or tap to browse your device</small><em>JPG · PNG · WEBP · UP TO 20 PHOTOS</em></label><input id="photoInput" type="file" accept="image/*" multiple hidden>
+            <div class="upload-meta"><span id="photoCount">0 / 20 photos added</span><button id="clearPhotos" class="quiet">Clear all</button></div><div id="thumbs" class="thumbs"></div>
+          </div>
+          <div class="panel"><div class="panel-title"><span>02</span><div><b>Give it a little context</b><small>Optional — let the photos lead</small></div></div>
+            <label class="field-label">Project title<input id="projectTitle" placeholder="e.g. Little moments in June"></label>
+            <label class="field-label">A little note<input id="projectNote" placeholder="A summer worth remembering..."></label>
+            <label class="field-label">Creative direction<select id="direction"><option value="surprise">Surprise me — anything goes</option><option>Dreamy pastel</option><option>Vintage diary</option><option>Editorial</option><option>Playful scrapbook</option><option>Minimal & modern</option><option>Travel journal</option><option>Romantic keepsake</option></select></label>
+          </div>
+          <div class="panel"><div class="panel-title"><span>03</span><div><b>Make something unexpected</b><small>Fresh compositions, not recoloured templates</small></div></div><div class="generation-note"><span>✧</span><p>Each generation shuffles layout structure, image placement, crop, scale, layering, typography and decorative details.</p></div><button class="primary full" id="generateBtn">✧ Generate 8 different designs</button><small class="fineprint">AI analyses your photos and creates eight distinct scrapbook art directions. Ask it to remix the designs below.</small></div>
+        </div>
+        <div class="results-area"><div class="results-head"><div><div class="eyebrow">YOUR DESIGN CANVAS</div><h2>Made from your moments</h2><p id="resultSub">Upload photos to reveal your first set of ideas.</p></div><button class="outline" id="moreBtn" disabled>↻ Generate more</button></div><div id="designResults" class="design-results"><div class="empty-canvas"><div class="empty-stack"><span>✿</span><b>Your canvas is waiting</b><small>Add photos and let the creative chaos begin.</small></div></div></div></div>
+      </div>
+    </section>
+    <section class="page" id="page-explore"><div class="page-intro"><div class="eyebrow">A LIBRARY OF POSSIBILITIES</div><h1>Explore <em>designs</em></h1><p>Browse visual directions. Your generated compositions will always be unique.</p></div><div class="filter-row"><button class="filter active">All ideas</button><button class="filter">Scrapbook</button><button class="filter">Editorial</button><button class="filter">Minimal</button><button class="filter">Playful</button><button class="filter">Travel</button></div><div class="explore-grid" id="exploreGrid"></div></section>
+    <section class="page" id="page-playground"><div class="page-intro"><div class="eyebrow">NO RULES, JUST PLAY</div><h1>Design <em>playground</em></h1><p>Little creative tools for turning photographs into keepsakes.</p></div><div class="tool-grid">
+      <div class="tool-card"><span>▧</span><h3>Polaroid wall</h3><p>Scatter snapshots like a wall of memories.</p><button class="text-link" data-page="studio">Try it →</button></div>
+      <div class="tool-card"><span>▥</span><h3>Photo strip</h3><p>A film-booth-inspired strip of moments.</p><button class="text-link" data-page="studio">Try it →</button></div>
+      <div class="tool-card"><span>✂</span><h3>Cutout collage</h3><p>Layer subjects, paper and playful shapes.</p><button class="text-link" data-page="studio">Try it →</button></div>
+      <div class="tool-card"><span>▤</span><h3>Magazine cover</h3><p>Make your everyday moments the cover story.</p><button class="text-link" data-page="studio">Try it →</button></div>
+      <div class="tool-card"><span>✿</span><h3>Memory timeline</h3><p>Arrange your photos into a visual story.</p><button class="text-link" data-page="studio">Try it →</button></div>
+      <div class="tool-card"><span>◌</span><h3>Moodboard maker</h3><p>Build a feeling from colours and photographs.</p><button class="text-link" data-page="studio">Try it →</button></div>
+    </div></section>
+    <section class="page" id="page-projects"><div class="page-intro"><div class="eyebrow">YOUR CREATIVE ARCHIVE</div><h1>My <em>projects</em></h1><p>All the little stories you've started making.</p></div><div id="projectGrid" class="project-grid"><div class="empty-state"><span>▤</span><b>No projects yet</b><small>Your saved designs will live here.</small><button class="primary" data-page="studio">Create your first project</button></div></div></section>
+    <section class="page" id="page-saved"><div class="page-intro"><div class="eyebrow">THE ONES YOU LOVE</div><h1>Your <em>favourites</em></h1><p>Keep the designs you want to come back to.</p></div><div class="empty-state"><span>♡</span><b>A little space for favourites</b><small>Tap the heart on any generated design to save it.</small></div></section>
+    <section class="page" id="page-exports"><div class="page-intro"><div class="eyebrow">READY TO KEEP</div><h1>Export <em>centre</em></h1><p>Take your memories from screen to paper.</p></div><div class="export-options"><div><span>▧</span><b>PNG</b><small>High-quality image</small></div><div><span>▤</span><b>JPEG</b><small>Smaller image file</small></div><div><span>▣</span><b>PDF</b><small>Print-ready document</small></div></div><p class="notice">Choose Export on a design in the Studio. A4 portrait canvas is used for scrapbook pages. Print-ready 300 DPI export and multi-page PDF are planned for the next build.</p></section>
+    <section class="page" id="page-settings"><div class="page-intro"><div class="eyebrow">MAKE YOUR SPACE YOURS</div><h1>Studio <em>settings</em></h1><p>Preferences for your creative space.</p></div><div class="panel settings-panel"><b>Canvas size</b><p>A4 portrait · 210 × 297 mm</p><hr><b>Photo upload limit</b><p>20 photos per generation</p><hr><b>Design generation</b><p>Randomised composition engine with duplicate-avoidance memory.</p></div></section>
+    <section class="page" id="page-help"><div class="page-intro"><div class="eyebrow">A LITTLE HELP</div><h1>How it <em>works</em></h1></div><div class="panel help-panel"><h3>Why do the designs look different?</h3><p>Each generation uses a new combination of composition families, image positions, scales, crop windows, rotation, typography and decorative treatments.</p><h3>Are these AI-generated?</h3><p>This first build contains a local random composition engine. The AI service is not connected yet. A secure server-side AI connection is needed for photo understanding and natural-language editing.</p><h3>Are my photos changed?</h3><p>Your original uploaded images are used as the source. The layout engine only arranges and crops them; it does not regenerate faces.</p></div></section>
+    <footer>Made with a little imagination <span>✿</span> <small>Little Keepsake · Creative memories studio</small></footer>
+  </main>
+</div>
+<script src="app.js"></script>
+</body></html>
